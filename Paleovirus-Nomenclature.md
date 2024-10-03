@@ -9,3 +9,4 @@ The first component is the classifier 'EFLN' (endogenous filo-like nucleoprotein
 The second component is a composite of two distinct subcomponents separated by a period: (i) the name of EVE group; (ii) a numeric ID that uniquely identifies the insertion. The numeric ID is an integer identifies a unique insertion locus that arose as a consequence of an initial germline infection. Thus, orthologous copies in different species are given the same number.
 
 The third component of the ID defines the set of host species in which the ortholog occurs.
+
