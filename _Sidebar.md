@@ -34,11 +34,6 @@
 7. **[Nomenclature](https://github.com/giffordlabcvr/Filovirus-GLUE/wiki/Paleovirus-Nomenclature)**
 8. **[Phylogenies](https://github.com/giffordlabcvr/Filovirus-GLUE/wiki/Paleovirus-Phylogenies)**
 
-## Usage
-
-1. **[[Usage Overview]]**
-
-
 ## Reference
 
 1. **[Related Publications](https://github.com/giffordlabcvr/Filovirus-GLUE/wiki/Related-Publications)**
