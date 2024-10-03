@@ -1,0 +1,1 @@
+Filovirus-GLUE incorporates a [**standard set of filovirus genome features**](https://github.com/giffordlabcvr/Filovirus-GLUE/blob/master/glue/build/hepadnaFeatures.glue) and defines **[their locations](https://github.com/giffordlabcvr/Filovirus-GLUE/blob/master/glue/build/hepadnaExplicitFeatureLocations.glue)** on reference genome sequences for each filovirus species.
