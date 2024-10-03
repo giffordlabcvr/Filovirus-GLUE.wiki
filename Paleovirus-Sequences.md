@@ -1,4 +1,4 @@
-### **Where do the EFV data come from?**
+### **Where do the EVE data come from?**
 
 EVE sequences were recovered from whole genome sequence (WGS) assemblies via **database-integrated genome screening (DIGS)** using the [**DIGS tool**](https://giffordlabcvr.github.io/DIGS-tool/).
 
