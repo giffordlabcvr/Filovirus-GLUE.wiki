@@ -2,7 +2,7 @@
 
 We have applied a systematic approach to naming EVE, following a convention developed for [endogenous retroviruses](https://retrovirology.biomedcentral.com/articles/10.1186/s12977-018-0442-1). Each element was assigned a unique identifier (ID) constructed from a defined set of components.
 
-![EFV Nomenclature](./images/efv-nomenclature.jpg)
+![EFV Nomenclature](./images/efv-nomenclature.png)
 
 The first component is the classifier 'EFLN' (endogenous filo-like nucleoprotein).
 
