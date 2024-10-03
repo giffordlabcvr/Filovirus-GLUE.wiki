@@ -8,7 +8,7 @@ All data pertaining to this screen are included in this repository, or in the as
 -   The complete list of **invertebrate** genomes screened can be found [**here**](https://github.com/giffordlabcvr/Filovirus-GLUE-EVE/blob/master/digs/invertebrate-genomes-screened.csv).
 -   The set of **filovirus** polypeptide sequences used as probes can be found [**here**](https://github.com/giffordlabcvr/Filovirus-GLUE-EVE/blob/main/digs/filo-probes.faa).
 -   The final set of **filovirus** and **EFV** polypeptide sequences used as references can be found [**here**](https://github.com/giffordlabcvr/Filovirus-GLUE-EVE/blob/main/digs/filo-refs.faa).
--   Input parameters for screening using the [**DIGS tool**](https://giffordlabcvr.github.io/DIGS-tool/) can be found [**here**](https://github.com/giffordlabcvr/Filovirus-GLUE/blob/master/digs/filo-refs.faa).
+-   Input parameters for screening using the [**DIGS tool**](https://giffordlabcvr.github.io/DIGS-tool/) can be found [**here**](https://github.com/giffordlabcvr/Filovirus-GLUE-EVE/blob/main/digs/filo-eve-screen-digs.ctl).
 
 ### **Raw EVE sequences and data**
 
