@@ -50,7 +50,7 @@ Filovirus-GLUE provides a structured framework for organizing and managing genom
 
 #### 2\. **Comprehensive Genomic Analyses**
 
-The platform enables researchers to conduct comprehensive comparative genomic analyses, including phylogenetic studies, genetic variation assessments, and identification of conserved and divergent regions among filoviruses. By offering tools for alignment, visualization, and phylogenetic tree construction, Filovirus-GLUE allows scientists to explore evolutionary relationships and gain insights into the genetic factors that contribute to virulence and transmission dynamics.
+The platform enables researchers to conduct comprehensive comparative genomic analyses, including phylogenetic studies, genetic variation assessments, and identification of conserved and divergent regions among filoviruses. Tools and data packaged with Filovirus-GLUE facilitate exploration of evolutionary relationships, and can help reveal insights into the genetic factors that contribute to virulence and transmission dynamics.
 
 #### 3\. **Integration with Bioinformatics Tools**
 
