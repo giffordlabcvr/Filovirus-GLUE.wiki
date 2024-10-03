@@ -4,10 +4,10 @@ EVE sequences were recovered from whole genome sequence (WGS) assemblies via **d
 
 All data pertaining to this screen are included in this repository, or in the associated "DIGS-for-EVEs" project.
 
--   The complete list of **vertebrate** genomes screened can be found [**here**](https://github.com/giffordlabcvr/Filovirus-GLUE/blob/master/digs/vertebrate-genomes-screened.csv).
--   The complete list of **invertebrate** genomes screened can be found [**here**](https://github.com/giffordlabcvr/Filovirus-GLUE/blob/master/digs/invertebrate-genomes-screened.csv).
--   The set of **filovirus** polypeptide sequences used as probes can be found [**here**](https://github.com/giffordlabcvr/Filovirus-GLUE/blob/master/digs/-probes.faa).
--   The final set of **filovirus** and **EFV** polypeptide sequences used as references can be found [**here**](https://github.com/giffordlabcvr/Filovirus-GLUE/blob/master/digs/eve_1_filo.ctl).
+-   The complete list of **vertebrate** genomes screened can be found [**here**](https://github.com/giffordlabcvr/Filovirus-GLUE-EVE/blob/master/digs/vertebrate-genomes-screened.csv).
+-   The complete list of **invertebrate** genomes screened can be found [**here**](https://github.com/giffordlabcvr/Filovirus-GLUE-EVE/blob/master/digs/invertebrate-genomes-screened.csv).
+-   The set of **filovirus** polypeptide sequences used as probes can be found [**here**](https://github.com/giffordlabcvr/Filovirus-GLUE-EVE/blob/master/digs/-probes.faa).
+-   The final set of **filovirus** and **EFV** polypeptide sequences used as references can be found [**here**](https://github.com/giffordlabcvr/Filovirus-GLUE-EVE/blob/master/digs/eve_1_filo.ctl).
 -   Input parameters for screening using the [**DIGS tool**](https://giffordlabcvr.github.io/DIGS-tool/) can be found [**here**](https://github.com/giffordlabcvr/Filovirus-GLUE/blob/master/digs/filo-refs.faa).
 
 ### **Raw EVE sequences and data**
