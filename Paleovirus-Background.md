@@ -1,6 +1,6 @@
 We have used GLUE to organise the fossil record of filoviruses. You can access these data [in this repository](https://github.com/giffordlabcvr/Filovirus-GLUE/tree/master). This website provides a description of Filovirus-GLUE's paleovirus component, and quick links to specific data items.
 
-![Species with endogenous filoviruses](file:///Users/robertgifford/Desktop/filo-web/website/assets/images/eve-header.jpg)
+![Species with endogenous filoviruses](./images/eve-header.jpg)
 
 > Some of the species in which we identified EVEs derived from filoviruses left to right: xxx (*xxxx*), xxxx (*xxx*), xxx (family xxxx), xxxx (*xxxx*).
 
