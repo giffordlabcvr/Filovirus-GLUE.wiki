@@ -24,8 +24,8 @@ Nucleotide level data in FASTA format (individual files) are [**here**](https://
 
 Sequences included in this project are linked to auxiliary data in tabular format, this includes:
 
-1.  [Basic taxonomic data](https://github.com/giffordlabcvr/Filoviridae-GLUE-EVE/blob/master/tabular/eve/eve-refseqs-side-data.tsv) for genome-length virus reference sequence in **ncbi-refseqs**.
-2.  [Locus data](https://github.com/giffordlabcvr/Filoviridae-GLUE-EVE/blob/master/tabular/locus/eve-locus-data.tsv) for the EVE sequences in **fasta-curated**.
+1.  [Basic taxonomic data](https://github.com/giffordlabcvr/Filovirus-GLUE-EVE/blob/master/tabular/eve/eve-refseqs-side-data.tsv) for genome-length virus reference sequence in **ncbi-refseqs**.
+2.  [Locus data](https://github.com/giffordlabcvr/Filovirus-GLUE-EVE/blob/master/tabular/locus/eve-locus-data.tsv) for the EVE sequences in **fasta-curated**.
 
 
 * * * * *
