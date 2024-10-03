@@ -12,17 +12,6 @@ Firstly, these sequences be used to exclude any potential 'false positive' hits 
 
 In addition, when new filovirus species are identified, inclusion of EVEs in phylogenetic analyses can often provide useful information about their broader ecology and evolution, including (uniquely) their long-term evolution.
 
-### **Where do the EFV data come from?**
-
-EVE sequences were recovered from whole genome sequence (WGS) assemblies via **database-integrated genome screening (DIGS)** using the [**DIGS tool**](https://giffordlabcvr.github.io/DIGS-tool/).
-
-All data pertaining to this screen are included in this repository, or in the associated "DIGS-for-EVEs" project.
-
--   The complete list of **vertebrate** genomes screened can be found [**here**](https://github.com/giffordlabcvr/Filovirus-GLUE/blob/master/digs/vertebrate-genomes-screened.csv).
--   The complete list of **invertebrate** genomes screened can be found [**here**](https://github.com/giffordlabcvr/Filovirus-GLUE/blob/master/digs/invertebrate-genomes-screened.csv).
--   The set of **filovirus** polypeptide sequences used as probes can be found [**here**](https://github.com/giffordlabcvr/Filovirus-GLUE/blob/master/digs/-probes.faa).
--   The final set of **filovirus** and **EFV** polypeptide sequences used as references can be found [**here**](https://github.com/giffordlabcvr/Filovirus-GLUE/blob/master/digs/eve_1_filo.ctl).
--   Input parameters for screening using the [**DIGS tool**](https://giffordlabcvr.github.io/DIGS-tool/) can be found [**here**](https://github.com/giffordlabcvr/Filovirus-GLUE/blob/master/digs/filo-refs.faa).
 
 ### **Paleovirus-specific schema extensions**
 
