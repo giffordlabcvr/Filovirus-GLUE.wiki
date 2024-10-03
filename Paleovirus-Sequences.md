@@ -20,4 +20,12 @@ Raw data in tabular format are [**here**](https://github.com/giffordlabcvr/Filov
 
 Nucleotide level data in FASTA format (individual files) are [**here**](https://github.com/giffordlabcvr/Filovirus-GLUE/blob/master/tabular/efv-refseqs/efv-refseq-side-data.tsv).
 
+### **Sequence-associated data**
+
+Sequences included in this project are linked to auxiliary data in tabular format, this includes:
+
+1.  [Basic taxonomic data](https://github.com/giffordlabcvr/Filoviridae-GLUE/blob/master/tabular/eve/eve-refseqs-side-data.tsv) for genome-length virus reference sequence in **ncbi-refseqs**.
+2.  [Locus data](https://github.com/giffordlabcvr/Filoviridae-GLUE/blob/master/tabular/locus/eve-locus-data.tsv) for the EVE sequences in **fasta-curated**.
+
+
 * * * * *
