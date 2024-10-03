@@ -12,13 +12,4 @@ Firstly, these sequences be used to exclude any potential 'false positive' hits 
 
 In addition, when new filovirus species are identified, inclusion of EVEs in phylogenetic analyses can often provide useful information about their broader ecology and evolution, including (uniquely) their long-term evolution.
 
-
-### **Paleovirus-specific schema extensions**
-
-The paleovirus component of Filovirus-GLUE extends GLUE's [**core schema**](http://glue-tools.cvr.gla.ac.uk/#/coreSchema) to allow the capture of EVE-specific data. These schema extensions are defined in [**this file**](https://github.com/giffordlabcvr/Filovirus-GLUE/blob/master/glue/core/filoSchemaExtensionsPaleovirus.glue) and comprise two additional table: 'locus_data' and 'refcon_data'. Both tables are linked to the main 'sequence' table via the 'sequenceID' field.
-
-The '**locus_data**' table contains EVE locus information: e.g. species, assembly, scaffold, location coordinates.
-
-The '**refcon_data**' table contains summary information for individual EVE insertions. It refers to the reference sequences constructed to represent each insertion, which reflect our best efforts to reconstruct progenitor virus sequences as they might have looked when they initially integrated into the germline of ancestral species.
-
 * * * * *
