@@ -21,11 +21,4 @@ The '**locus_data**' table contains EVE locus information: e.g. species, assembl
 
 The '**refcon_data**' table contains summary information for individual EVE insertions. It refers to the reference sequences constructed to represent each insertion, which reflect our best efforts to reconstruct progenitor virus sequences as they might have looked when they initially integrated into the germline of ancestral species.
 
-### **EVE reference sequences and data**
-
-We constructed reference sequences for EVEs using alignments of EVE sequences derived from the same initial germline colonisation event - i.e. orthologous elements in distinct species, and paralogous elements that have arisen via intragenomic duplication of EVE sequences.
-
-![Species with endogenous filoviruses](./images/eve-midlevel1.jpg)
-
-
 * * * * *
