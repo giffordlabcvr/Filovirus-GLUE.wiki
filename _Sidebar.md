@@ -32,7 +32,3 @@
 6. **[Alignments](https://github.com/giffordlabcvr/Filovirus-GLUE/wiki/Paleovirus-MSAs)**
 7. **[Nomenclature](https://github.com/giffordlabcvr/Filovirus-GLUE/wiki/Paleovirus-Nomenclature)**
 8. **[Phylogenies](https://github.com/giffordlabcvr/Filovirus-GLUE/wiki/Paleovirus-Phylogenies)**
-
-## Reference
-
-1. **[Related Publications](https://github.com/giffordlabcvr/Filovirus-GLUE/wiki/Related-Publications)**
