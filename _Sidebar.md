@@ -9,7 +9,7 @@
 ## GLUE Concepts
 
 1. **[Project Data Model](https://github.com/giffordlabcvr/Filovirus-GLUE/wiki/Core-Schema)**
-2. **[Interacting with Projects](https://github.com/giffordlabcvr/Filovirus-GLUE/wiki/Navigating-and-Querying)**
+2. **[Command Layer](https://github.com/giffordlabcvr/Filovirus-GLUE/wiki/Navigating-and-Querying)**
 3. **[Alignment Tree Concept](https://github.com/giffordlabcvr/Filovirus-GLUE/wiki/Alignment-Tree)**
 4. **[[Scripting Layer]]**
 
