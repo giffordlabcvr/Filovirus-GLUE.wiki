@@ -22,7 +22,7 @@
 4. **[[Sequence Data]]**
 5. **[Alignments](https://github.com/giffordlabcvr/Filovirus-GLUE/wiki/CRESS%E2%80%90GLUE-Alignment-Tree)**
 
-## Paleovirus Project
+## EVE Project
 
 1. **[Background](https://github.com/giffordlabcvr/Filovirus-GLUE/wiki/Paleovirus-Background)**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/Filovirus-GLUE/wiki/Paleovirus-Schema-Extensions)** 
