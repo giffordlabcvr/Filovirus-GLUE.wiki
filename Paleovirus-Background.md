@@ -3,7 +3,7 @@ Overview of the Filovirus-GLUE-EVE Project Extension
 
 The **Filovirus-GLUE-EVE** project extension leverages advances in genomic sequencing and computational frameworks to explore the ecology, evolution, and diversity of filoviruses. This resource is built using the GLUE framework, which facilitates comparative genomic analysis through the integration of sequence data, alignments, phylogenies, and metadata. The project provides a comprehensive catalog of filovirus-derived endogenous viral elements (EVEs), offering insights into their evolutionary history and biogeographic distribution. It aims to fill gaps in our understanding of filoviruses by analyzing both endogenous sequences and their relationship with exogenous filoviruses.
 
-### Background
+## Background
 
 Whole-genome sequencing of vertebrates has revealed that DNA sequences derived from filoviruses---EVEs---are stably integrated into the genomes of diverse mammals. These EVEs provide a unique lens through which to investigate ancient filovirus-host interactions. Unlike their exogenous counterparts, filovirus EVEs are only distantly related to contemporary filoviruses, offering a window into their evolutionary past.
 
@@ -11,7 +11,7 @@ Whole-genome sequencing of vertebrates has revealed that DNA sequences derived f
 
 > Some of the species in which we identified EVEs derived from filoviruses.
 
-### Data Mining
+## Data Mining
 
 1.  **Systematic Screening and Distribution**\
     Using the DIGS tool, 874 vertebrate genomes were screened, revealing 266 distinct filovirus-derived EVE loci. These elements were exclusively found in mammals, particularly marsupials, bats, and rodents, with nucleoprotein (NP) and viral protein (VP) genes being the most commonly represented.
@@ -31,7 +31,9 @@ Whole-genome sequencing of vertebrates has revealed that DNA sequences derived f
 5.  **Biogeographic Patterns**\
     Basal filovirus EVEs have strong associations with Southern Hemisphere species, consistent with a Gondwanan origin of ancestral filoviruses.
 
-### Applications and Implications
+* * * * *
+
+## Applications and Implications
 
 The Filovirus-GLUE-EVE project contributes to several critical areas of filovirus research:
 
@@ -40,12 +42,5 @@ The Filovirus-GLUE-EVE project contributes to several critical areas of filoviru
 -   **Comparative Genomics**: Providing a curated dataset for studying host-virus interactions and viral protein functions.
 -   **Public Health**: Informing strategies for surveillance and preparedness, especially in understanding zoonotic transmission pathways.
 
-### Future Directions and Placeholder Sections
-
--   **Analysis of Ancient Filovirus Proteins**: Comparative analyses of conserved regions, structural studies, and functional implications of reconstructed EVE proteins.
--   **Insights into Viral Reservoirs**: Expanding data on rodent and bat EVEs to refine hypotheses about natural filovirus reservoirs.
--   **Integration with Broader Resources**: Linking Filovirus-GLUE-EVE data with external databases and tools to facilitate interdisciplinary research.
-
-This project extension exemplifies how GLUE's capabilities can drive forward the understanding of viral evolution and ecology by integrating cutting-edge computational methods with robust genomic datasets.
 
 * * * * *
