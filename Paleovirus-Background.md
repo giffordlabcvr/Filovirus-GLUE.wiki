@@ -4,7 +4,7 @@ The **Filovirus-GLUE-EVE** project extension can be used to explore the ecology,
 
 ## Background
 
-Whole-genome sequencing of vertebrates has revealed that DNA sequences derived from filoviruses---EVEs---are stably integrated into the genomes of diverse mammals. These EVEs provide a unique lens through which to investigate ancient filovirus-host interactions. Unlike their exogenous counterparts, filovirus EVEs are only distantly related to contemporary filoviruses, offering a window into their evolutionary past.
+Whole-genome sequencing of vertebrates has revealed that DNA sequences derived from filoviruse - endogenous viral elements (EVEs) - are stably integrated into the genomes of diverse mammals. These EVEs provide a unique lens through which to investigate ancient filovirus-host interactions. Unlike their exogenous counterparts, filovirus EVEs are only distantly related to contemporary filoviruses, offering a window into their evolutionary past.
 
 ![Species with endogenous filoviruses](./images/eve-header.jpg)
 
