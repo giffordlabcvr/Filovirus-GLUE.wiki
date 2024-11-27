@@ -6,14 +6,6 @@
 4. **[Native Installation](https://github.com/giffordlabcvr/Filovirus-GLUE/wiki/Native-Installation)**
 5. **[Docker Installation](https://github.com/giffordlabcvr/Filovirus-GLUE/wiki/Docker-Installation)**
 
-## GLUE Concepts
-
-1. **[Project Data Model](https://github.com/giffordlabcvr/Filovirus-GLUE/wiki/Core-Schema)**
-2. **[Command Layer](https://github.com/giffordlabcvr/Filovirus-GLUE/wiki/Navigating-and-Querying)**
-3. **[Alignment Tree Concept](https://github.com/giffordlabcvr/Filovirus-GLUE/wiki/Alignment-Tree)**
-4. **[[Scripting Layer]]**
-
-
 ## Core Project
 
 1. **[Overview](https://github.com/giffordlabcvr/Filovirus-GLUE/wiki/Core-Project-Overview)**
@@ -32,3 +24,23 @@
 6. **[Alignments](https://github.com/giffordlabcvr/Filovirus-GLUE/wiki/Paleovirus-MSAs)**
 7. **[Nomenclature](https://github.com/giffordlabcvr/Filovirus-GLUE/wiki/Paleovirus-Nomenclature)**
 8. **[Phylogenies](https://github.com/giffordlabcvr/Filovirus-GLUE/wiki/Paleovirus-Phylogenies)**
+
+* * * * *
+
+## GLUE User Guide
+
+1. **[Project Data Model](https://github.com/giffordlabcvr/gluetools/wiki/Core-Schema)**
+2. **[Schema Extensions](https://github.com/giffordlabcvr/gluetools/wiki/Schema-Extensions)**
+3. **[Modules](https://github.com/giffordlabcvr/gluetools/wiki/Modules)**
+4. **[Alignments](https://github.com/giffordlabcvr/gluetools/wiki/Alignments-and-Alignment-Trees)**
+5. **[Variations](https://github.com/giffordlabcvr/gluetools/wiki/Variations)**
+6. **[Scripting Layer](https://github.com/giffordlabcvr/gluetools/wiki/Scripting-Layer)**
+7. **[Freemarker Templates](https://github.com/giffordlabcvr/gluetools/wiki/Freemarker-Templates)**
+
+## Command Reference
+
+1. **[Command Mode Reference](http://glue-tools.cvr.gla.ac.uk/#/commandModes)**
+2. **[Mode Non-Specific Commands](http://glue-tools.cvr.gla.ac.uk/#/nonModeCommands)**
+3. **[Module Type Reference](http://glue-tools.cvr.gla.ac.uk/#/moduleReference)**
+
+* * * * *
