@@ -1,6 +1,6 @@
 ## Overview
 
-The **Filovirus-GLUE-EVE** project extension leverages advances in genomic sequencing and computational frameworks to explore the ecology, evolution, and diversity of filoviruses. This resource is built using the GLUE framework, which facilitates comparative genomic analysis through the integration of sequence data, alignments, phylogenies, and metadata. The project provides a comprehensive catalog of filovirus-derived endogenous viral elements (EVEs), offering insights into their evolutionary history and biogeographic distribution. It aims to fill gaps in our understanding of filoviruses by analyzing both endogenous sequences and their relationship with exogenous filoviruses.
+The **Filovirus-GLUE-EVE** project extension can be used to explore the ecology, evolution, and diversity of ancient filoviruses, and their impact on hosts. This resource is built using the GLUE framework, which facilitates comparative genomic analysis through the integration of sequence data, alignments, phylogenies, and metadata. The project provides a comprehensive catalog of filovirus-derived endogenous viral elements (EVEs), offering insights into their evolutionary history and biogeographic distribution. It aims to fill gaps in our understanding of filoviruses by analyzing both endogenous sequences and their relationship with exogenous filoviruses.
 
 ## Background
 
