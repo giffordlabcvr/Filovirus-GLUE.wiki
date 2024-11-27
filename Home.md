@@ -1,16 +1,14 @@
 Welcome to the **Filovirus-GLUE** User Guide!
 
-### Project Overview
-
-* * * * *
+## Project Overview
 
 Filovirus-GLUE is a specialized resource designed to support the comparative genomic analysis of filoviruses (family *Filoviridae*), developed using the [GLUE software framework](https://github.com/giffordlabcvr/gluetools).
 
 This resource leverages the GLUE software framework, providing an efficient, standardized platform for analyzing viral genomes. By integrating sequences, annotations, and relational data into a comprehensive, extensible system, Filovirus-GLUE facilitates advanced computational analysis, reducing the need for manual data handling and enabling researchers to focus on scientific discovery.
 
-### Key Features
-
 * * * * *
+
+## Key Features
 
 1.  **Comprehensive Genomic Database**: Filovirus-GLUE integrates a curated collection of filovirus genome sequences from various species, providing a robust foundation for comparative genomics research.
 
@@ -24,10 +22,9 @@ This resource leverages the GLUE software framework, providing an efficient, sta
 
 5.  **Efficient and Reproducible Data Management**: Filovirus-GLUE enhances efficiency through the reuse of high-value data items, such as multiple sequence alignments, while ensuring reproducibility by providing a platform for sharing standardized analyses.
 
-
-### Getting Started
-
 * * * * *
+
+## Getting Started
 
 To begin using Filovirus-GLUE for comparative genomic analysis, follow these steps:
 
