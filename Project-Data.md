@@ -14,6 +14,7 @@ The sequence data in this project derive from multiple distinct sources:
 
 **fasta-refseqs**: [EVE reference sequences](https://github.com/giffordlabcvr/Filoviridae-GLUE/blob/master/tabular/eve/ecv-refseqs-side-data.tsv) - i.e. best-guess estimates of the ancestral sequences of the filoviruses that gave rise to EVEs. Where possible these are consensus/ancestral sequences derived from alignments [included in this project](https://github.com/giffordlabcvr/Filoviridae-GLUE/tree/master/alignments/eve/tip/). Sequence IDs used in this source correspond to the names of the unique EVE loci they represent (see [here](https://retrovirology.biomedcentral.com/articles/10.1186/s12977-018-0442-1) for details).
 
+* * * * *
 
 
 ## Multiple sequence alignments (MSAs)
