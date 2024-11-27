@@ -23,7 +23,9 @@ Sequences included in this project are linked to auxiliary data in tabular forma
 1.  [Basic taxonomic data](https://github.com/giffordlabcvr/Filovirus-GLUE-EVE/blob/master/tabular/eve/eve-refseqs-side-data.tsv) for genome-length virus reference sequence in **ncbi-refseqs**.
 2.  [Locus data](https://github.com/giffordlabcvr/Filovirus-GLUE-EVE/blob/main/tabular/eve/eve-side-data.tsv) for the EVE sequences in **fasta-curated**.
 
-### **EVE reference sequences and data**
+* * * * *
+
+## EVE Reference Sequences and Data
 
 We constructed reference sequences for EVEs using alignments of EVE sequences derived from the same initial germline colonisation event - i.e. orthologous elements in distinct species, and paralogous elements that have arisen via intragenomic duplication of EVE sequences.
 
