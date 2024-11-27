@@ -1,4 +1,4 @@
-### **Where do the EVE data come from?**
+## EVE Data Mining
 
 EVE sequences were recovered from whole genome sequence (WGS) assemblies via **database-integrated genome screening (DIGS)** using the [**DIGS tool**](https://giffordlabcvr.github.io/DIGS-tool/).
 
@@ -59,7 +59,7 @@ The third component of the ID defines the range host species in which the orthol
 
 * * * * *
 
-### **Phylogenetic trees**
+## Phylogenetic Trees
 
 We used GLUE to implement an automated process for deriving midpoint rooted, annotated trees from the alignments included in our project.
 
