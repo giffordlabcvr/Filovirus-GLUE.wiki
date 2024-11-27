@@ -1,10 +1,3 @@
-Endogenous viral elements (EVEs) are sequences derived from viruses that occur within eukaryotic genomes. 
-
-
-> Some of the species in which we identified EVEs derived from filoviruses.
-
-* * * * *
-
 Overview of the Filovirus-GLUE-EVE Project Extension
 ====================================================
 
@@ -16,6 +9,7 @@ Whole-genome sequencing of vertebrates has revealed that DNA sequences derived f
 
 ![Species with endogenous filoviruses](./images/eve-header.jpg)
 
+> Some of the species in which we identified EVEs derived from filoviruses.
 
 ### Data Mining
 
